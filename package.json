@@ -1,0 +1,21 @@
+{
+  "name": "rhythm-dots-game",
+  "version": "1.0.0",
+  "description": "节奏光点网页小游戏",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "rhythm",
+    "music"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
